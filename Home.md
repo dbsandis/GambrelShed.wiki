@@ -18,7 +18,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 # 🗓 **Weekend-By-Weekend Build Plan (2-Day Weekends, 2 People)**
 
-## **Weekend 1 — Layout + Walls**
+## **Weekend 1 — Layout + Walls** 01/09-11/2026
 
 **Goals**
 
@@ -39,7 +39,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 2 — Stand Walls + Sheath Walls**
+## **Weekend 2 — Stand Walls + Sheath Walls** 01/16-18/2026
 
 **Goals**
 
@@ -60,7 +60,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 3 — Build Gambrel Roof Trusses**
+## **Weekend 3 — Build Gambrel Roof Trusses** 01/23-25-10/2026
 
 **Goals**
 
@@ -82,7 +82,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 4 — Install Roof Trusses & Ridge Structure**
+## **Weekend 4 — Install Roof Trusses & Ridge Structure** 01/30-31-02/01/2026
 
 **Goals**
 
@@ -102,7 +102,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 5 — Roof Sheathing + Underlayment**
+## **Weekend 5 — Roof Sheathing + Underlayment** 02/06-08/2026
 
 **Goals**
 
@@ -120,7 +120,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 6 — Install Roofing**
+## **Weekend 6 — Install Roofing**  02/13-15/2026
 
 **Goals**
 
@@ -141,7 +141,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 7 — Install Siding (T1-11)**
+## **Weekend 7 — Install Siding (T1-11)** 02/20-22/2026
 
 **Goals**
 
@@ -161,7 +161,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 8 — Trim, Soffits, Fascia**
+## **Weekend 8 — Trim, Soffits, Fascia** 02/27-03/01/2026
 
 **Goals**
 
@@ -183,7 +183,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 9 — Doors + Windows**
+## **Weekend 9 — Doors + Windows** 03/06-08/2026
 
 **Goals**
 
@@ -205,7 +205,7 @@ It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
 
 ---
 
-## **Weekend 10 — Paint + Final Punch List**
+## **Weekend 10 — Paint + Final Punch List** 03/13-15/2026
 
 **Goals**
 
