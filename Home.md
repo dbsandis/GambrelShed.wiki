@@ -1,238 +1,198 @@
-Welcome to the GambrelShed wiki!
-Your **Printable Shopping Sheet** is ready:
+Absolutely — if the **left wall and rear wall sit close to the existing building**, then they must be **100% completed on the ground** (framed, sheathed, wrapped, trimmed, windows cut in, etc.) before lifting them into place.
 
-📄 **Download Printable Excel Sheet:**
-👉 [[Printable_Gambrel_Shed_Shopping_Sheet.xlsx](sandbox:/mnt/data/Printable_Gambrel_Shed_Shopping_Sheet.xlsx)](sandbox:/mnt/data/Printable_Gambrel_Shed_Shopping_Sheet.xlsx)
-
-This is formatted cleanly for printing and taking to Home Depot or Lowe’s.
+Below is the **updated weekend build schedule** incorporating that change, along with realistic sequencing for a 12×24 gambrel shed built near another structure.
 
 ---
 
-# 🔨 Two-Day Weekend Work Plan (for 2 people)
+# 🔨 **Updated 10-Weekend Build Schedule**
 
-This plan assumes **Saturday + Sunday**, 2 workers, **7 hours/day**, steady pace, and typical DIY skills.
+## *(Includes full completion of left & rear walls before raising them)*
 
-It breaks the full 12×24 Gambrel Shed build into **weekend work modules**.
+### ✅ Key Change Incorporated
+
+**Left wall (24 ft) and rear wall (12 ft) must be fully finished before elevating**, because you won’t have access to the exterior once they’re up against the house/structure.
 
 ---
 
-# 🗓 **Weekend-By-Weekend Build Plan (2-Day Weekends, 2 People)**
+# 🗓 **Weekend-by-Weekend Breakdown (2 people, Sat + Sun)**
 
-## **Weekend 1 — Layout + Walls** 01/09-11/2026
+---
+
+## **Weekend 1 — Cut & Build ALL Wall Panels (Full Completion for Left & Rear Walls)**
 
 **Goals**
 
-* Snap lines, layout wall locations
-* Frame all four walls
-* Build headers and openings
+* Cut every stud, header, plate, trimmer
+* Build all four wall frames on the ground
+* Fully finish *left wall* and *rear wall*
 
 **Tasks**
 
-* Build long side walls with 2×4 studs
-* Build front/back walls with door/window framing
-* Install temporary bracing
+* Frame left wall and rear wall 100%
+* Install OSB sheathing on left & rear walls (complete)
+* Cut window/door openings on those two walls
+* Install housewrap on left & rear walls
+* Install trim on left & rear walls (1×4, 1×8)
+* Pre-mark stud locations for top plates
+* Begin front/right wall framing if time allows
 
-**Materials Used**
-
-* W1–W6 from cut list
-* Screws & nails
+**Why now?**
+These walls must be *finished while laying flat*, since you won't be able to wrap or trim them after lifting.
 
 ---
 
-## **Weekend 2 — Stand Walls + Sheath Walls** 01/16-18/2026
+## **Weekend 2 — Finish Front + Right Walls + Double-Check Left/Rear**
 
 **Goals**
 
-* Stand all walls
-* Square structure
-* Install wall OSB
+* Complete front wall framing (door opening)
+* Complete right wall framing
+* Sheath front and right walls
+* DO NOT wrap or trim these yet (you’ll have access after walls are up)
 
 **Tasks**
 
-* Raise walls, plumb, brace
-* Install 7/16" OSB sheathing
-* Cut openings
-
-**Materials**
-
-* Wall sheathing
-* Fasteners
+* Install headers & trimmers
+* Sheath front & right walls with OSB
+* Label all walls for lift direction
+* Install temporary lifting handles
 
 ---
 
-## **Weekend 3 — Build Gambrel Roof Trusses** 01/23-25-10/2026
+## **Weekend 3 — Stand Walls in the Correct Order**
 
-**Goals**
+**Order of Standing**
 
-* Assemble all gambrel trusses on the floor
-* Install plywood gussets
-* Build overhangs
+1. **Rear wall first**
+2. **Left wall** (push tight to building)
+3. **Right wall**
+4. **Front wall**
 
 **Tasks**
 
-* Cut 46× 2×6 roof members
-* Cut and attach gussets
-* Pre-assemble overhang rafters
+* Raise rear then left wall — square and brace
+* Raise right wall — tie corners
+* Raise front wall last — square building
+* Install top plates and corner studs
+* Check diagonals, tie walls together
 
-**Materials**
-
-* R-series roof lumber
-* ½" gusset plywood
-* Screws, glue
+**Important Change**
+Left & rear walls will be **fully finished** before raising per your constraint.
 
 ---
 
-## **Weekend 4 — Install Roof Trusses & Ridge Structure** 01/30-31-02/01/2026
-
-**Goals**
-
-* Lift trusses
-* Install blocking
-* Brace permanently
+## **Weekend 4 — Gambrel Roof Truss Construction (All on Ground)**
 
 **Tasks**
 
-* Place trusses 24" OC
+* Cut all 2×6 gambrel angles
+* Build full truss set (46 pcs + gussets)
+* Build overhang rafters
+* Cut blocking and birdsmouths (if in plans)
+
+**Notes**
+Build everything on the slab-floor for accuracy.
+
+---
+
+## **Weekend 5 — Install Roof Trusses + Bracing**
+
+**Tasks**
+
+* Lift trusses to top plates (two people can do this with ladders)
+* Brace trusses in place
 * Install hurricane ties
-* Install sub-fascia
-
-**Materials**
-
-* Rafters, ties, blocking
+* Install blocking and sub-fascia
+* Prepare for roof decking
 
 ---
 
-## **Weekend 5 — Roof Sheathing + Underlayment** 02/06-08/2026
-
-**Goals**
-
-* Fully deck the roof
-* Weatherproof the structure
+## **Weekend 6 — Roof Sheathing + Waterproofing**
 
 **Tasks**
 
-* Install ¾" roof sheathing
-* Apply ice/water shield or tar paper
-
-**Materials**
-
-* R2, R6, sheathing
+* Install plywood roof sheathing
+* Install ice & water shield or felt
+* Install drip edge on all gambrel transitions
+* Install ridge vent cut (if desired)
 
 ---
 
-## **Weekend 6 — Install Roofing**  02/13-15/2026
-
-**Goals**
-
-* Complete shingle roof
-* Install drip edge & vents
+## **Weekend 7 — Roofing (Shingles or Metal)**
 
 **Tasks**
 
-* Shingle main roof
-* Add ridge vent (optional)
-* Install metal drip edge
-
-**Materials**
-
-* Shingles
-* Drip edge
-* Closure strips
+* Install starter strip
+* Install shingles or metal PBR
+* Install ridge cap
+* Seal edges + flashing
 
 ---
 
-## **Weekend 7 — Install Siding (T1-11)** 02/20-22/2026
-
-**Goals**
-
-* Completely side the shed
-* Prepare for trim
+## **Weekend 8 — Siding (Front + Right Walls Only)**
 
 **Tasks**
 
-* Install 4×8 and 4×10 T1-11
-* Nail & seal edges
-* Cut around windows/doors
+* Install 4×8 and 4×10 T1-11 siding
+* Cut openings as needed
+* Nail pattern per code
+* Caulk seams
 
-**Materials**
-
-* T1-11 siding
-* Screws/nails
+**Left/rear walls are already finished from Weekend 1.**
 
 ---
 
-## **Weekend 8 — Trim, Soffits, Fascia** 02/27-03/01/2026
-
-**Goals**
-
-* Finish corners
-* Add decorative trim
-* Prep for painting
+## **Weekend 9 — Trim + Soffits + Fascia**
 
 **Tasks**
 
-* Install 1×4 and 1×8 trim
+* Install remaining trim
 * Install soffit plywood
-* Seal gaps and joints
-
-**Materials**
-
-* Trim boards
-* Soffit plywood
-* Caulk
+* Finish fascia boards
+* Prepare for paint
+* Seal around windows & doors
 
 ---
 
-## **Weekend 9 — Doors + Windows** 03/06-08/2026
-
-**Goals**
-
-* Secure structure
-* Add weather-tightness
+## **Weekend 10 — Doors, Windows, Paint + Final Finish**
 
 **Tasks**
 
-* Install double front doors
-* Install side door
-* Install two 30×30 windows
-* Weatherstrip
-
-**Materials**
-
-* Door hardware
-* Windows
-* Shims
+* Install double door
+* Install side entry door
+* Install two PVC windows
+* Caulk, paint, touch-up
+* Hardware adjustments
+* Final walk-through
 
 ---
 
-## **Weekend 10 — Paint + Final Punch List** 03/13-15/2026
+# 📦 Want an Updated Printable Planner?
 
-**Goals**
+I can generate *any or all* of the following:
 
-* Protect all surfaces
-* Final tighten/adjustments
-* Cleanup
+### ✔️ **Updated Printable Shopping Sheet**
 
-**Tasks**
+Reflecting the new build order
 
-* Prime and paint siding & trim
-* Finish door trim
-* Adjust hinges/locks
-* Caulk final gaps
+### ✔️ **Updated 10-Weekend Project Planner (Excel or PDF)**
 
-**Materials**
+With the new dependency rules for left/rear walls
 
-* Paint/stain
-* Caulk
+### ✔️ **Weekly Shopping Checklist**
+
+“What to buy before each weekend”
+
+### ✔️ **Cut List With Weekend Assignment**
+
+Every stick of lumber assigned to the correct work weekend
 
 ---
 
-# ✔️ All Set!
+Just tell me:
 
-If you'd like, I can now generate:
+👉 **"Yes, update all documents"**
+or
+👉 **“Create an Excel/PDF version of this schedule.”**
 
-📌 A combined **Weekend Scheduler + Shopping Checklist** (all in one file)
-📌 A **PDF version** for printing
-📌 A **lumber-only list**, **roof-only list**, or store-specific list (HD/Lowe’s)
-
-Would you like a **PDF**, **combined workbook**, or **weekly shopping binder** next?
+I can output everything in downloadable format.
